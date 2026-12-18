@@ -1,0 +1,60 @@
+benchmark: 7 scenario(s) × 5 mode(s) × 5 repeats on 2 logical cores
+
+== Light (1500 tasks, ≈350 ms of predicted work) — medians of 5 runs ==
+mode              wall ms  speedup  vsFixed   tasks/s     cpu% wrkUtil%   avgWait  avgAct  steals  reject  threads
+sequential          304.5     1.00     0.55      4927     77.5     99.5    150.89    1.00       0       0        1
+fixed               168.7     1.80     1.00      8891     98.5     98.9     85.17    2.00       0       0        2
+adaptive            151.4     2.01     1.11      9908     97.4     99.3     76.23    2.00       0       0        2
+random-steal        266.5     1.14     0.63      5628     99.2     98.5    125.69    2.00      73       0        2
+hybrid              226.4     1.34     0.75      6626     97.6     97.3    130.50    2.00      81       0        2
+
+== Heavy (80 tasks, ≈1047 ms of predicted work) — medians of 5 runs ==
+mode              wall ms  speedup  vsFixed   tasks/s     cpu% wrkUtil%   avgWait  avgAct  steals  reject  threads
+sequential          936.9     1.00     0.51        85     51.2    100.0    437.08    1.00       0       0        1
+fixed               480.2     1.95     1.00       167     98.0     99.7    237.56    2.00       0       0        2
+adaptive            503.2     1.86     0.95       159     97.4     99.7    250.13    1.98       0       0        2
+random-steal        516.6     1.81     0.93       155     95.1     97.7    228.21    2.00       4       0        2
+hybrid              531.0     1.76     0.90       151     97.9     99.1    265.89    1.98       5       0        2
+
+== Balanced (400 tasks, ≈829 ms of predicted work) — medians of 5 runs ==
+mode              wall ms  speedup  vsFixed   tasks/s     cpu% wrkUtil%   avgWait  avgAct  steals  reject  threads
+sequential          708.2     1.00     0.48       565     51.5     99.8    354.70    1.00       0       0        1
+fixed               340.1     2.08     1.00      1176     98.4     99.5    166.85    2.00       0       0        2
+adaptive            350.2     2.02     0.97      1142     99.2     99.5    169.00    2.00       0       0        2
+random-steal        337.7     2.10     1.01      1185     98.8     99.3    153.56    2.00      49       0        2
+hybrid              385.5     1.84     0.88      1038     98.0     99.1    191.71    2.00      25       0        2
+
+== Highly uneven (500 tasks, ≈1248 ms of predicted work) — medians of 5 runs ==
+mode              wall ms  speedup  vsFixed   tasks/s     cpu% wrkUtil%   avgWait  avgAct  steals  reject  threads
+sequential         1137.1     1.00     0.54       440     50.7    100.0    577.68    1.00       0       0        1
+fixed               619.2     1.84     1.00       808     95.3     97.4    299.99    2.00       0       0        2
+adaptive            594.1     1.91     1.04       842     95.8     98.2    292.04    1.94       0       0        2
+random-steal        582.6     1.95     1.06       858     98.7     99.0    291.89    2.00      11       0        2
+hybrid              628.9     1.81     0.98       795     98.7     99.7    296.85    2.00      34       0        2
+
+== Sudden spikes (2678 tasks, ≈916 ms of predicted work) — medians of 5 runs ==
+mode              wall ms  speedup  vsFixed   tasks/s     cpu% wrkUtil%   avgWait  avgAct  steals  reject  threads
+sequential         1499.7     1.00     1.00      1786     34.7     57.1     24.74    1.00       0       0        1
+fixed              1499.7     1.00     1.00      1786     37.3     32.4      8.25    2.00       0       0        2
+adaptive           1499.8     1.00     1.00      1786     36.3     54.2      7.51    1.17       0       0        2
+random-steal       1499.7     1.00     1.00      1786     40.0     31.9      6.37    2.00     744       0        2
+hybrid             1499.7     1.00     1.00      1786     39.0     54.5      6.65    1.16      20       2        2
+
+== Gradually decreasing (1476 tasks, ≈1715 ms of predicted work) — medians of 5 runs ==
+mode              wall ms  speedup  vsFixed   tasks/s     cpu% wrkUtil%   avgWait  avgAct  steals  reject  threads
+sequential         1496.8     1.00     1.00       986     52.4     99.3    293.50    1.00       0       0        1
+fixed              1496.9     1.00     1.00       986     52.1     51.6     26.80    2.00       0       0        2
+adaptive           1496.9     1.00     1.00       986     55.8     65.2     25.69    1.62       0       0        2
+random-steal       1497.0     1.00     1.00       986     55.4     54.4     32.76    2.00     141       0        2
+hybrid             1497.4     1.00     1.00       986     55.4     65.9     33.86    1.59      61       7        2
+
+== Continuous arrivals (1506 tasks, ≈2216 ms of predicted work) — medians of 5 runs ==
+mode              wall ms  speedup  vsFixed   tasks/s     cpu% wrkUtil%   avgWait  avgAct  steals  reject  threads
+sequential         1966.5     1.00     0.77       766     52.1     99.2    245.43    1.00       0       0        1
+fixed              1517.3     1.30     1.00       993     71.8     73.7      4.20    2.00       0       0        2
+adaptive           1517.5     1.30     1.00       992     69.4     75.2      3.61    1.81       0       0        2
+random-steal       1512.7     1.30     1.00       996     75.3     76.2      5.86    2.00     226       0        2
+hybrid             1516.8     1.30     1.00       993     75.6     81.4      5.40    1.80     140      12        2
+
+results: results/bench.json
+csv:     results/bench.csv

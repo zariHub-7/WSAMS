@@ -1,0 +1,289 @@
+calibrating kernels (JIT warm-up)... 0.000476643,0.00316469,0.00436498,0.0303500
+[  0/288] light · sequential · warm-up
+[  1/288] light · fixed · warm-up
+[  2/288] light · adaptive · warm-up
+[  3/288] light · random-steal · warm-up
+[  4/288] light · hybrid · warm-up
+[  5/288] light · auto · warm-up
+[  7/288] light · sequential · run 1/5: 297.3 ms
+[  8/288] light · fixed · run 1/5: 42.8 ms
+[  9/288] light · adaptive · run 1/5: 43.9 ms
+[ 10/288] light · random-steal · run 1/5: 109.4 ms
+[ 11/288] light · hybrid · run 1/5: 40.9 ms
+[ 12/288] light · auto · run 1/5: 40.6 ms
+[ 13/288] light · fixed · run 2/5: 42.2 ms
+[ 14/288] light · adaptive · run 2/5: 39.4 ms
+[ 15/288] light · random-steal · run 2/5: 38.5 ms
+[ 16/288] light · hybrid · run 2/5: 43.9 ms
+[ 17/288] light · auto · run 2/5: 44.3 ms
+[ 18/288] light · sequential · run 2/5: 326.9 ms
+[ 19/288] light · adaptive · run 3/5: 41.7 ms
+[ 20/288] light · random-steal · run 3/5: 34.7 ms
+[ 21/288] light · hybrid · run 3/5: 44.3 ms
+[ 22/288] light · auto · run 3/5: 41.8 ms
+[ 23/288] light · sequential · run 3/5: 295.5 ms
+[ 24/288] light · fixed · run 3/5: 37.5 ms
+[ 25/288] light · random-steal · run 4/5: 37.5 ms
+[ 26/288] light · hybrid · run 4/5: 42.6 ms
+[ 27/288] light · auto · run 4/5: 40.6 ms
+[ 28/288] light · sequential · run 4/5: 295.8 ms
+[ 29/288] light · fixed · run 4/5: 36.0 ms
+[ 30/288] light · adaptive · run 4/5: 39.0 ms
+[ 31/288] light · hybrid · run 5/5: 40.1 ms
+[ 32/288] light · auto · run 5/5: 40.9 ms
+[ 33/288] light · sequential · run 5/5: 297.7 ms
+[ 34/288] light · fixed · run 5/5: 43.5 ms
+[ 35/288] light · adaptive · run 5/5: 46.4 ms
+[ 36/288] light · random-steal · run 5/5: 38.6 ms
+[ 36/288] heavy · sequential · warm-up
+[ 37/288] heavy · fixed · warm-up
+[ 38/288] heavy · adaptive · warm-up
+[ 39/288] heavy · random-steal · warm-up
+[ 40/288] heavy · hybrid · warm-up
+[ 41/288] heavy · auto · warm-up
+[ 43/288] heavy · sequential · run 1/5: 923.3 ms
+[ 44/288] heavy · fixed · run 1/5: 106.6 ms
+[ 45/288] heavy · adaptive · run 1/5: 134.5 ms
+[ 46/288] heavy · random-steal · run 1/5: 119.5 ms
+[ 47/288] heavy · hybrid · run 1/5: 122.4 ms
+[ 48/288] heavy · auto · run 1/5: 114.9 ms
+[ 49/288] heavy · fixed · run 2/5: 123.4 ms
+[ 50/288] heavy · adaptive · run 2/5: 111.9 ms
+[ 51/288] heavy · random-steal · run 2/5: 120.2 ms
+[ 52/288] heavy · hybrid · run 2/5: 115.0 ms
+[ 53/288] heavy · auto · run 2/5: 144.1 ms
+[ 54/288] heavy · sequential · run 2/5: 942.5 ms
+[ 55/288] heavy · adaptive · run 3/5: 116.8 ms
+[ 56/288] heavy · random-steal · run 3/5: 116.3 ms
+[ 57/288] heavy · hybrid · run 3/5: 114.3 ms
+[ 58/288] heavy · auto · run 3/5: 112.9 ms
+[ 59/288] heavy · sequential · run 3/5: 954.5 ms
+[ 60/288] heavy · fixed · run 3/5: 114.1 ms
+[ 61/288] heavy · random-steal · run 4/5: 125.0 ms
+[ 62/288] heavy · hybrid · run 4/5: 115.6 ms
+[ 63/288] heavy · auto · run 4/5: 115.7 ms
+[ 64/288] heavy · sequential · run 4/5: 928.9 ms
+[ 65/288] heavy · fixed · run 4/5: 115.5 ms
+[ 66/288] heavy · adaptive · run 4/5: 116.6 ms
+[ 67/288] heavy · hybrid · run 5/5: 121.5 ms
+[ 68/288] heavy · auto · run 5/5: 105.0 ms
+[ 69/288] heavy · sequential · run 5/5: 922.8 ms
+[ 70/288] heavy · fixed · run 5/5: 117.0 ms
+[ 71/288] heavy · adaptive · run 5/5: 115.3 ms
+[ 72/288] heavy · random-steal · run 5/5: 117.2 ms
+[ 72/288] balanced · sequential · warm-up
+[ 73/288] balanced · fixed · warm-up
+[ 74/288] balanced · adaptive · warm-up
+[ 75/288] balanced · random-steal · warm-up
+[ 76/288] balanced · hybrid · warm-up
+[ 77/288] balanced · auto · warm-up
+[ 79/288] balanced · sequential · run 1/5: 700.9 ms
+[ 80/288] balanced · fixed · run 1/5: 85.7 ms
+[ 81/288] balanced · adaptive · run 1/5: 83.8 ms
+[ 82/288] balanced · random-steal · run 1/5: 75.8 ms
+[ 83/288] balanced · hybrid · run 1/5: 83.3 ms
+[ 84/288] balanced · auto · run 1/5: 85.8 ms
+[ 85/288] balanced · fixed · run 2/5: 86.2 ms
+[ 86/288] balanced · adaptive · run 2/5: 89.4 ms
+[ 87/288] balanced · random-steal · run 2/5: 95.5 ms
+[ 88/288] balanced · hybrid · run 2/5: 84.6 ms
+[ 89/288] balanced · auto · run 2/5: 88.4 ms
+[ 90/288] balanced · sequential · run 2/5: 695.6 ms
+[ 91/288] balanced · adaptive · run 3/5: 84.7 ms
+[ 92/288] balanced · random-steal · run 3/5: 85.4 ms
+[ 93/288] balanced · hybrid · run 3/5: 81.9 ms
+[ 94/288] balanced · auto · run 3/5: 83.9 ms
+[ 95/288] balanced · sequential · run 3/5: 695.8 ms
+[ 96/288] balanced · fixed · run 3/5: 93.0 ms
+[ 97/288] balanced · random-steal · run 4/5: 77.4 ms
+[ 98/288] balanced · hybrid · run 4/5: 84.1 ms
+[ 99/288] balanced · auto · run 4/5: 81.2 ms
+[100/288] balanced · sequential · run 4/5: 704.9 ms
+[101/288] balanced · fixed · run 4/5: 81.3 ms
+[102/288] balanced · adaptive · run 4/5: 87.1 ms
+[103/288] balanced · hybrid · run 5/5: 92.1 ms
+[104/288] balanced · auto · run 5/5: 90.7 ms
+[105/288] balanced · sequential · run 5/5: 697.1 ms
+[106/288] balanced · fixed · run 5/5: 82.7 ms
+[107/288] balanced · adaptive · run 5/5: 103.4 ms
+[108/288] balanced · random-steal · run 5/5: 80.5 ms
+[108/288] uneven · sequential · warm-up
+[109/288] uneven · fixed · warm-up
+[110/288] uneven · adaptive · warm-up
+[111/288] uneven · random-steal · warm-up
+[112/288] uneven · hybrid · warm-up
+[113/288] uneven · auto · warm-up
+[115/288] uneven · sequential · run 1/5: 1077.9 ms
+[116/288] uneven · fixed · run 1/5: 168.3 ms
+[117/288] uneven · adaptive · run 1/5: 162.6 ms
+[118/288] uneven · random-steal · run 1/5: 168.8 ms
+[119/288] uneven · hybrid · run 1/5: 155.7 ms
+[120/288] uneven · auto · run 1/5: 160.3 ms
+[121/288] uneven · fixed · run 2/5: 162.7 ms
+[122/288] uneven · adaptive · run 2/5: 222.1 ms
+[123/288] uneven · random-steal · run 2/5: 198.4 ms
+[124/288] uneven · hybrid · run 2/5: 184.9 ms
+[125/288] uneven · auto · run 2/5: 163.7 ms
+[126/288] uneven · sequential · run 2/5: 1061.1 ms
+[127/288] uneven · adaptive · run 3/5: 176.3 ms
+[128/288] uneven · random-steal · run 3/5: 163.2 ms
+[129/288] uneven · hybrid · run 3/5: 147.6 ms
+[130/288] uneven · auto · run 3/5: 186.4 ms
+[131/288] uneven · sequential · run 3/5: 1069.2 ms
+[132/288] uneven · fixed · run 3/5: 158.4 ms
+[133/288] uneven · random-steal · run 4/5: 167.5 ms
+[134/288] uneven · hybrid · run 4/5: 148.3 ms
+[135/288] uneven · auto · run 4/5: 153.2 ms
+[136/288] uneven · sequential · run 4/5: 1061.3 ms
+[137/288] uneven · fixed · run 4/5: 173.7 ms
+[138/288] uneven · adaptive · run 4/5: 169.4 ms
+[139/288] uneven · hybrid · run 5/5: 153.7 ms
+[140/288] uneven · auto · run 5/5: 152.7 ms
+[141/288] uneven · sequential · run 5/5: 1056.3 ms
+[142/288] uneven · fixed · run 5/5: 171.7 ms
+[143/288] uneven · adaptive · run 5/5: 161.4 ms
+[144/288] uneven · random-steal · run 5/5: 168.8 ms
+[144/288] spike · sequential · warm-up
+[145/288] spike · fixed · warm-up
+[146/288] spike · adaptive · warm-up
+[147/288] spike · random-steal · warm-up
+[148/288] spike · hybrid · warm-up
+[149/288] spike · auto · warm-up
+[151/288] spike · sequential · run 1/5: 4265.9 ms
+[152/288] spike · fixed · run 1/5: 1499.8 ms
+[153/288] spike · adaptive · run 1/5: 1500.1 ms
+[154/288] spike · random-steal · run 1/5: 1499.8 ms
+[155/288] spike · hybrid · run 1/5: 1500.0 ms
+[156/288] spike · auto · run 1/5: 1500.2 ms
+[157/288] spike · fixed · run 2/5: 1499.8 ms
+[158/288] spike · adaptive · run 2/5: 1500.0 ms
+[159/288] spike · random-steal · run 2/5: 1499.8 ms
+[160/288] spike · hybrid · run 2/5: 1499.9 ms
+[161/288] spike · auto · run 2/5: 1500.0 ms
+[162/288] spike · sequential · run 2/5: 4230.6 ms
+[163/288] spike · adaptive · run 3/5: 1500.1 ms
+[164/288] spike · random-steal · run 3/5: 1499.8 ms
+[165/288] spike · hybrid · run 3/5: 1500.6 ms
+[166/288] spike · auto · run 3/5: 1499.9 ms
+[167/288] spike · sequential · run 3/5: 4332.5 ms
+[168/288] spike · fixed · run 3/5: 1499.8 ms
+[169/288] spike · random-steal · run 4/5: 1499.8 ms
+[170/288] spike · hybrid · run 4/5: 1499.9 ms
+[171/288] spike · auto · run 4/5: 1500.0 ms
+[172/288] spike · sequential · run 4/5: 4276.1 ms
+[173/288] spike · fixed · run 4/5: 1499.8 ms
+[174/288] spike · adaptive · run 4/5: 1500.5 ms
+[175/288] spike · hybrid · run 5/5: 1499.8 ms
+[176/288] spike · auto · run 5/5: 1499.9 ms
+[177/288] spike · sequential · run 5/5: 4229.0 ms
+[178/288] spike · fixed · run 5/5: 1499.8 ms
+[179/288] spike · adaptive · run 5/5: 1500.1 ms
+[180/288] spike · random-steal · run 5/5: 1499.9 ms
+[180/288] decreasing · sequential · warm-up
+[181/288] decreasing · fixed · warm-up
+[182/288] decreasing · adaptive · warm-up
+[183/288] decreasing · random-steal · warm-up
+[184/288] decreasing · hybrid · warm-up
+[185/288] decreasing · auto · warm-up
+[187/288] decreasing · sequential · run 1/5: 7307.9 ms
+[188/288] decreasing · fixed · run 1/5: 1502.2 ms
+[189/288] decreasing · adaptive · run 1/5: 1502.2 ms
+[190/288] decreasing · random-steal · run 1/5: 1502.4 ms
+[191/288] decreasing · hybrid · run 1/5: 1502.1 ms
+[192/288] decreasing · auto · run 1/5: 1502.2 ms
+[193/288] decreasing · fixed · run 2/5: 1502.2 ms
+[194/288] decreasing · adaptive · run 2/5: 1502.2 ms
+[195/288] decreasing · random-steal · run 2/5: 1502.2 ms
+[196/288] decreasing · hybrid · run 2/5: 1502.3 ms
+[197/288] decreasing · auto · run 2/5: 1502.3 ms
+[198/288] decreasing · sequential · run 2/5: 7311.1 ms
+[199/288] decreasing · adaptive · run 3/5: 1502.2 ms
+[200/288] decreasing · random-steal · run 3/5: 1502.2 ms
+[201/288] decreasing · hybrid · run 3/5: 1502.2 ms
+[202/288] decreasing · auto · run 3/5: 1502.2 ms
+[203/288] decreasing · sequential · run 3/5: 7312.0 ms
+[204/288] decreasing · fixed · run 3/5: 1502.2 ms
+[205/288] decreasing · random-steal · run 4/5: 1502.3 ms
+[206/288] decreasing · hybrid · run 4/5: 1502.2 ms
+[207/288] decreasing · auto · run 4/5: 1502.3 ms
+[208/288] decreasing · sequential · run 4/5: 7311.4 ms
+[209/288] decreasing · fixed · run 4/5: 1502.2 ms
+[210/288] decreasing · adaptive · run 4/5: 1502.3 ms
+[211/288] decreasing · hybrid · run 5/5: 1502.2 ms
+[212/288] decreasing · auto · run 5/5: 1502.3 ms
+[213/288] decreasing · sequential · run 5/5: 7307.1 ms
+[214/288] decreasing · fixed · run 5/5: 1502.2 ms
+[215/288] decreasing · adaptive · run 5/5: 1502.2 ms
+[216/288] decreasing · random-steal · run 5/5: 1502.3 ms
+[216/288] continuous · sequential · warm-up
+[217/288] continuous · fixed · warm-up
+[218/288] continuous · adaptive · warm-up
+[219/288] continuous · random-steal · warm-up
+[220/288] continuous · hybrid · warm-up
+[221/288] continuous · auto · warm-up
+[223/288] continuous · sequential · run 1/5: 9178.6 ms
+[224/288] continuous · fixed · run 1/5: 1520.7 ms
+[225/288] continuous · adaptive · run 1/5: 1519.9 ms
+[226/288] continuous · random-steal · run 1/5: 1519.6 ms
+[227/288] continuous · hybrid · run 1/5: 1519.0 ms
+[228/288] continuous · auto · run 1/5: 1520.4 ms
+[229/288] continuous · fixed · run 2/5: 1519.7 ms
+[230/288] continuous · adaptive · run 2/5: 1520.0 ms
+[231/288] continuous · random-steal · run 2/5: 1520.6 ms
+[232/288] continuous · hybrid · run 2/5: 1519.6 ms
+[233/288] continuous · auto · run 2/5: 1519.7 ms
+[234/288] continuous · sequential · run 2/5: 9201.7 ms
+[235/288] continuous · adaptive · run 3/5: 1519.5 ms
+[236/288] continuous · random-steal · run 3/5: 1520.3 ms
+[237/288] continuous · hybrid · run 3/5: 1520.4 ms
+[238/288] continuous · auto · run 3/5: 1519.5 ms
+[239/288] continuous · sequential · run 3/5: 9189.8 ms
+[240/288] continuous · fixed · run 3/5: 1521.1 ms
+[241/288] continuous · random-steal · run 4/5: 1521.0 ms
+[242/288] continuous · hybrid · run 4/5: 1521.2 ms
+[243/288] continuous · auto · run 4/5: 1520.5 ms
+[244/288] continuous · sequential · run 4/5: 9288.1 ms
+[245/288] continuous · fixed · run 4/5: 1521.8 ms
+[246/288] continuous · adaptive · run 4/5: 1519.9 ms
+[247/288] continuous · hybrid · run 5/5: 1520.6 ms
+[248/288] continuous · auto · run 5/5: 1520.2 ms
+[249/288] continuous · sequential · run 5/5: 9253.6 ms
+[250/288] continuous · fixed · run 5/5: 1521.0 ms
+[251/288] continuous · adaptive · run 5/5: 1520.9 ms
+[252/288] continuous · random-steal · run 5/5: 1519.9 ms
+[252/288] dynamic · sequential · warm-up
+[253/288] dynamic · fixed · warm-up
+[254/288] dynamic · adaptive · warm-up
+[255/288] dynamic · random-steal · warm-up
+[256/288] dynamic · hybrid · warm-up
+[257/288] dynamic · auto · warm-up
+[259/288] dynamic · sequential · run 1/5: 12575.1 ms
+[260/288] dynamic · fixed · run 1/5: 3001.5 ms
+[261/288] dynamic · adaptive · run 1/5: 3001.4 ms
+[262/288] dynamic · random-steal · run 1/5: 3001.4 ms
+[263/288] dynamic · hybrid · run 1/5: 3001.4 ms
+[264/288] dynamic · auto · run 1/5: 3001.4 ms
+[265/288] dynamic · fixed · run 2/5: 3001.4 ms
+[266/288] dynamic · adaptive · run 2/5: 3001.4 ms
+[267/288] dynamic · random-steal · run 2/5: 3001.4 ms
+[268/288] dynamic · hybrid · run 2/5: 3001.4 ms
+[269/288] dynamic · auto · run 2/5: 3001.4 ms
+[270/288] dynamic · sequential · run 2/5: 12613.1 ms
+[271/288] dynamic · adaptive · run 3/5: 3001.4 ms
+[272/288] dynamic · random-steal · run 3/5: 3001.4 ms
+[273/288] dynamic · hybrid · run 3/5: 3001.4 ms
+[274/288] dynamic · auto · run 3/5: 3001.4 ms
+[275/288] dynamic · sequential · run 3/5: 12566.8 ms
+[276/288] dynamic · fixed · run 3/5: 3001.4 ms
+[277/288] dynamic · random-steal · run 4/5: 3001.4 ms
+[278/288] dynamic · hybrid · run 4/5: 3001.5 ms
+[279/288] dynamic · auto · run 4/5: 3001.4 ms
+[280/288] dynamic · sequential · run 4/5: 12493.0 ms
+[281/288] dynamic · fixed · run 4/5: 3001.4 ms
+[282/288] dynamic · adaptive · run 4/5: 3001.4 ms
+[283/288] dynamic · hybrid · run 5/5: 3001.5 ms
+[284/288] dynamic · auto · run 5/5: 3001.4 ms
+[285/288] dynamic · sequential · run 5/5: 12661.8 ms
+[286/288] dynamic · fixed · run 5/5: 3001.4 ms
+[287/288] dynamic · adaptive · run 5/5: 3001.4 ms
+[288/288] dynamic · random-steal · run 5/5: 3001.4 ms

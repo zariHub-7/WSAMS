@@ -1,0 +1,213 @@
+Picked up JAVA_TOOL_OPTIONS: 
+Picked up _JAVA_OPTIONS: 
+calibrating kernels (JIT warm-up)... 0.000859236,0.00339874,0.00454901,0.0276294
+[  0/210] light ? sequential ? warm-up
+[  1/210] light ? fixed ? warm-up
+[  2/210] light ? adaptive ? warm-up
+[  3/210] light ? random-steal ? warm-up
+[  4/210] light ? hybrid ? warm-up
+[  6/210] light ? sequential ? run 1/5: 304.5 ms
+[  7/210] light ? fixed ? run 1/5: 168.7 ms
+[  8/210] light ? adaptive ? run 1/5: 148.2 ms
+[  9/210] light ? random-steal ? run 1/5: 179.4 ms
+[ 10/210] light ? hybrid ? run 1/5: 226.4 ms
+[ 11/210] light ? fixed ? run 2/5: 178.7 ms
+[ 12/210] light ? adaptive ? run 2/5: 197.2 ms
+[ 13/210] light ? random-steal ? run 2/5: 189.2 ms
+[ 14/210] light ? hybrid ? run 2/5: 187.1 ms
+[ 15/210] light ? sequential ? run 2/5: 307.6 ms
+[ 16/210] light ? adaptive ? run 3/5: 195.1 ms
+[ 17/210] light ? random-steal ? run 3/5: 269.1 ms
+[ 18/210] light ? hybrid ? run 3/5: 259.3 ms
+[ 19/210] light ? sequential ? run 3/5: 250.9 ms
+[ 20/210] light ? fixed ? run 3/5: 228.4 ms
+[ 21/210] light ? random-steal ? run 4/5: 266.5 ms
+[ 22/210] light ? hybrid ? run 4/5: 271.4 ms
+[ 23/210] light ? sequential ? run 4/5: 329.0 ms
+[ 24/210] light ? fixed ? run 4/5: 164.8 ms
+[ 25/210] light ? adaptive ? run 4/5: 147.6 ms
+[ 26/210] light ? hybrid ? run 5/5: 177.1 ms
+[ 27/210] light ? sequential ? run 5/5: 288.5 ms
+[ 28/210] light ? fixed ? run 5/5: 157.6 ms
+[ 29/210] light ? adaptive ? run 5/5: 151.4 ms
+[ 30/210] light ? random-steal ? run 5/5: 272.2 ms
+[ 30/210] heavy ? sequential ? warm-up
+[ 31/210] heavy ? fixed ? warm-up
+[ 32/210] heavy ? adaptive ? warm-up
+[ 33/210] heavy ? random-steal ? warm-up
+[ 34/210] heavy ? hybrid ? warm-up
+[ 36/210] heavy ? sequential ? run 1/5: 857.4 ms
+[ 37/210] heavy ? fixed ? run 1/5: 519.9 ms
+[ 38/210] heavy ? adaptive ? run 1/5: 556.2 ms
+[ 39/210] heavy ? random-steal ? run 1/5: 522.5 ms
+[ 40/210] heavy ? hybrid ? run 1/5: 566.2 ms
+[ 41/210] heavy ? fixed ? run 2/5: 436.6 ms
+[ 42/210] heavy ? adaptive ? run 2/5: 494.2 ms
+[ 43/210] heavy ? random-steal ? run 2/5: 542.8 ms
+[ 44/210] heavy ? hybrid ? run 2/5: 531.0 ms
+[ 45/210] heavy ? sequential ? run 2/5: 959.7 ms
+[ 46/210] heavy ? adaptive ? run 3/5: 445.3 ms
+[ 47/210] heavy ? random-steal ? run 3/5: 455.3 ms
+[ 48/210] heavy ? hybrid ? run 3/5: 515.2 ms
+[ 49/210] heavy ? sequential ? run 3/5: 868.7 ms
+[ 50/210] heavy ? fixed ? run 3/5: 480.2 ms
+[ 51/210] heavy ? random-steal ? run 4/5: 499.4 ms
+[ 52/210] heavy ? hybrid ? run 4/5: 537.5 ms
+[ 53/210] heavy ? sequential ? run 4/5: 991.7 ms
+[ 54/210] heavy ? fixed ? run 4/5: 443.9 ms
+[ 55/210] heavy ? adaptive ? run 4/5: 503.2 ms
+[ 56/210] heavy ? hybrid ? run 5/5: 454.3 ms
+[ 57/210] heavy ? sequential ? run 5/5: 936.9 ms
+[ 58/210] heavy ? fixed ? run 5/5: 526.9 ms
+[ 59/210] heavy ? adaptive ? run 5/5: 523.6 ms
+[ 60/210] heavy ? random-steal ? run 5/5: 516.6 ms
+[ 60/210] balanced ? sequential ? warm-up
+[ 61/210] balanced ? fixed ? warm-up
+[ 62/210] balanced ? adaptive ? warm-up
+[ 63/210] balanced ? random-steal ? warm-up
+[ 64/210] balanced ? hybrid ? warm-up
+[ 66/210] balanced ? sequential ? run 1/5: 607.3 ms
+[ 67/210] balanced ? fixed ? run 1/5: 315.0 ms
+[ 68/210] balanced ? adaptive ? run 1/5: 317.3 ms
+[ 69/210] balanced ? random-steal ? run 1/5: 334.1 ms
+[ 70/210] balanced ? hybrid ? run 1/5: 391.3 ms
+[ 71/210] balanced ? fixed ? run 2/5: 356.3 ms
+[ 72/210] balanced ? adaptive ? run 2/5: 362.7 ms
+[ 73/210] balanced ? random-steal ? run 2/5: 390.1 ms
+[ 74/210] balanced ? hybrid ? run 2/5: 383.3 ms
+[ 75/210] balanced ? sequential ? run 2/5: 708.2 ms
+[ 76/210] balanced ? adaptive ? run 3/5: 366.4 ms
+[ 77/210] balanced ? random-steal ? run 3/5: 337.7 ms
+[ 78/210] balanced ? hybrid ? run 3/5: 385.5 ms
+[ 79/210] balanced ? sequential ? run 3/5: 718.8 ms
+[ 80/210] balanced ? fixed ? run 3/5: 340.1 ms
+[ 81/210] balanced ? random-steal ? run 4/5: 342.9 ms
+[ 82/210] balanced ? hybrid ? run 4/5: 392.9 ms
+[ 83/210] balanced ? sequential ? run 4/5: 736.7 ms
+[ 84/210] balanced ? fixed ? run 4/5: 345.5 ms
+[ 85/210] balanced ? adaptive ? run 4/5: 307.5 ms
+[ 86/210] balanced ? hybrid ? run 5/5: 369.9 ms
+[ 87/210] balanced ? sequential ? run 5/5: 704.6 ms
+[ 88/210] balanced ? fixed ? run 5/5: 325.5 ms
+[ 89/210] balanced ? adaptive ? run 5/5: 350.2 ms
+[ 90/210] balanced ? random-steal ? run 5/5: 316.0 ms
+[ 90/210] uneven ? sequential ? warm-up
+[ 91/210] uneven ? fixed ? warm-up
+[ 92/210] uneven ? adaptive ? warm-up
+[ 93/210] uneven ? random-steal ? warm-up
+[ 94/210] uneven ? hybrid ? warm-up
+[ 96/210] uneven ? sequential ? run 1/5: 1217.9 ms
+[ 97/210] uneven ? fixed ? run 1/5: 619.2 ms
+[ 98/210] uneven ? adaptive ? run 1/5: 594.1 ms
+[ 99/210] uneven ? random-steal ? run 1/5: 581.5 ms
+[100/210] uneven ? hybrid ? run 1/5: 628.9 ms
+[101/210] uneven ? fixed ? run 2/5: 638.0 ms
+[102/210] uneven ? adaptive ? run 2/5: 578.2 ms
+[103/210] uneven ? random-steal ? run 2/5: 560.2 ms
+[104/210] uneven ? hybrid ? run 2/5: 560.5 ms
+[105/210] uneven ? sequential ? run 2/5: 1137.1 ms
+[106/210] uneven ? adaptive ? run 3/5: 605.7 ms
+[107/210] uneven ? random-steal ? run 3/5: 634.1 ms
+[108/210] uneven ? hybrid ? run 3/5: 638.5 ms
+[109/210] uneven ? sequential ? run 3/5: 978.6 ms
+[110/210] uneven ? fixed ? run 3/5: 596.3 ms
+[111/210] uneven ? random-steal ? run 4/5: 582.6 ms
+[112/210] uneven ? hybrid ? run 4/5: 667.2 ms
+[113/210] uneven ? sequential ? run 4/5: 1249.5 ms
+[114/210] uneven ? fixed ? run 4/5: 639.5 ms
+[115/210] uneven ? adaptive ? run 4/5: 709.0 ms
+[116/210] uneven ? hybrid ? run 5/5: 601.6 ms
+[117/210] uneven ? sequential ? run 5/5: 1094.0 ms
+[118/210] uneven ? fixed ? run 5/5: 511.3 ms
+[119/210] uneven ? adaptive ? run 5/5: 592.2 ms
+[120/210] uneven ? random-steal ? run 5/5: 643.0 ms
+[120/210] spike ? sequential ? warm-up
+[121/210] spike ? fixed ? warm-up
+[122/210] spike ? adaptive ? warm-up
+[123/210] spike ? random-steal ? warm-up
+[124/210] spike ? hybrid ? warm-up
+[126/210] spike ? sequential ? run 1/5: 1499.7 ms
+[127/210] spike ? fixed ? run 1/5: 1499.6 ms
+[128/210] spike ? adaptive ? run 1/5: 1499.8 ms
+[129/210] spike ? random-steal ? run 1/5: 1499.7 ms
+[130/210] spike ? hybrid ? run 1/5: 1499.7 ms
+[131/210] spike ? fixed ? run 2/5: 1499.7 ms
+[132/210] spike ? adaptive ? run 2/5: 1499.8 ms
+[133/210] spike ? random-steal ? run 2/5: 1499.7 ms
+[134/210] spike ? hybrid ? run 2/5: 1499.7 ms
+[135/210] spike ? sequential ? run 2/5: 1499.7 ms
+[136/210] spike ? adaptive ? run 3/5: 1499.8 ms
+[137/210] spike ? random-steal ? run 3/5: 1499.7 ms
+[138/210] spike ? hybrid ? run 3/5: 1499.7 ms
+[139/210] spike ? sequential ? run 3/5: 1499.8 ms
+[140/210] spike ? fixed ? run 3/5: 1499.7 ms
+[141/210] spike ? random-steal ? run 4/5: 1499.7 ms
+[142/210] spike ? hybrid ? run 4/5: 1499.6 ms
+[143/210] spike ? sequential ? run 4/5: 1499.6 ms
+[144/210] spike ? fixed ? run 4/5: 1499.7 ms
+[145/210] spike ? adaptive ? run 4/5: 1499.6 ms
+[146/210] spike ? hybrid ? run 5/5: 1499.6 ms
+[147/210] spike ? sequential ? run 5/5: 1499.7 ms
+[148/210] spike ? fixed ? run 5/5: 1499.7 ms
+[149/210] spike ? adaptive ? run 5/5: 1499.7 ms
+[150/210] spike ? random-steal ? run 5/5: 1499.7 ms
+[150/210] decreasing ? sequential ? warm-up
+[151/210] decreasing ? fixed ? warm-up
+[152/210] decreasing ? adaptive ? warm-up
+[153/210] decreasing ? random-steal ? warm-up
+[154/210] decreasing ? hybrid ? warm-up
+[156/210] decreasing ? sequential ? run 1/5: 1556.9 ms
+[157/210] decreasing ? fixed ? run 1/5: 1496.9 ms
+[158/210] decreasing ? adaptive ? run 1/5: 1496.7 ms
+[159/210] decreasing ? random-steal ? run 1/5: 1496.7 ms
+[160/210] decreasing ? hybrid ? run 1/5: 1496.7 ms
+[161/210] decreasing ? fixed ? run 2/5: 1496.7 ms
+[162/210] decreasing ? adaptive ? run 2/5: 1497.0 ms
+[163/210] decreasing ? random-steal ? run 2/5: 1497.0 ms
+[164/210] decreasing ? hybrid ? run 2/5: 1497.2 ms
+[165/210] decreasing ? sequential ? run 2/5: 1496.8 ms
+[166/210] decreasing ? adaptive ? run 3/5: 1496.8 ms
+[167/210] decreasing ? random-steal ? run 3/5: 1497.1 ms
+[168/210] decreasing ? hybrid ? run 3/5: 1497.9 ms
+[169/210] decreasing ? sequential ? run 3/5: 1496.8 ms
+[170/210] decreasing ? fixed ? run 3/5: 1497.4 ms
+[171/210] decreasing ? random-steal ? run 4/5: 1496.6 ms
+[172/210] decreasing ? hybrid ? run 4/5: 1497.4 ms
+[173/210] decreasing ? sequential ? run 4/5: 1496.8 ms
+[174/210] decreasing ? fixed ? run 4/5: 1497.5 ms
+[175/210] decreasing ? adaptive ? run 4/5: 1497.5 ms
+[176/210] decreasing ? hybrid ? run 5/5: 1497.6 ms
+[177/210] decreasing ? sequential ? run 5/5: 1661.5 ms
+[178/210] decreasing ? fixed ? run 5/5: 1496.8 ms
+[179/210] decreasing ? adaptive ? run 5/5: 1496.9 ms
+[180/210] decreasing ? random-steal ? run 5/5: 1497.5 ms
+[180/210] continuous ? sequential ? warm-up
+[181/210] continuous ? fixed ? warm-up
+[182/210] continuous ? adaptive ? warm-up
+[183/210] continuous ? random-steal ? warm-up
+[184/210] continuous ? hybrid ? warm-up
+[186/210] continuous ? sequential ? run 1/5: 1842.0 ms
+[187/210] continuous ? fixed ? run 1/5: 1517.8 ms
+[188/210] continuous ? adaptive ? run 1/5: 1516.5 ms
+[189/210] continuous ? random-steal ? run 1/5: 1516.5 ms
+[190/210] continuous ? hybrid ? run 1/5: 1521.1 ms
+[191/210] continuous ? fixed ? run 2/5: 1512.9 ms
+[192/210] continuous ? adaptive ? run 2/5: 1517.6 ms
+[193/210] continuous ? random-steal ? run 2/5: 1507.9 ms
+[194/210] continuous ? hybrid ? run 2/5: 1519.0 ms
+[195/210] continuous ? sequential ? run 2/5: 1930.6 ms
+[196/210] continuous ? adaptive ? run 3/5: 1517.5 ms
+[197/210] continuous ? random-steal ? run 3/5: 1513.1 ms
+[198/210] continuous ? hybrid ? run 3/5: 1514.5 ms
+[199/210] continuous ? sequential ? run 3/5: 1966.5 ms
+[200/210] continuous ? fixed ? run 3/5: 1513.4 ms
+[201/210] continuous ? random-steal ? run 4/5: 1507.8 ms
+[202/210] continuous ? hybrid ? run 4/5: 1516.8 ms
+[203/210] continuous ? sequential ? run 4/5: 2123.7 ms
+[204/210] continuous ? fixed ? run 4/5: 1517.3 ms
+[205/210] continuous ? adaptive ? run 4/5: 1512.2 ms
+[206/210] continuous ? hybrid ? run 5/5: 1514.7 ms
+[207/210] continuous ? sequential ? run 5/5: 2023.9 ms
+[208/210] continuous ? fixed ? run 5/5: 1519.7 ms
+[209/210] continuous ? adaptive ? run 5/5: 1520.4 ms
+[210/210] continuous ? random-steal ? run 5/5: 1512.7 ms

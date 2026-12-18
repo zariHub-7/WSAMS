@@ -1,0 +1,51 @@
+  ok    replay: incremental reads with an unlimited batch retain later events        5 ms
+  ok    deque: empty pops/steals return null                              5 ms
+  ok    deque: owner FIFO at front, thieves take newest at back          17 ms
+  ok    deque: concurrent push/pop/steal - every item exactly once      240 ms
+  ok    central queue: producer/consumer with blocking waits             90 ms
+  ok    policy: steals a batch from a heavily loaded victim               5 ms
+  ok    policy: rejects when victim will reach the task soon              0 ms
+  ok    policy: rejects when benefit < gainFactor x overhead             11 ms
+  ok    policy: orphaned queue is always rescued                          0 ms
+  ok    policy: victim ranking prefers orphans, then highest load        51 ms
+  ok    predictor: learns from history and reduces error                131 ms
+  ok    modes: all six execute every task exactly once with correct results     1472 ms
+  ok    modes: timed scenario (spike) correct in every mode            4416 ms
+  ok    edge: empty workload completes immediately                       89 ms
+  ok    edge: single task, more workers than tasks                      152 ms
+  ok    edge: oversubscribed pool (4x cores workers)                    397 ms
+  ok    large: 20,000 tiny tasks (random-steal + hybrid + fixed)        326 ms
+  ok    concurrency: many producer threads submit simultaneously       1114 ms
+  ok    lifecycle: repeated create/shutdown (incl. with pending work) never hangs      224 ms
+  ok    adaptive: grows on spikes, shrinks when idle, stays within limits     1926 ms
+  ok    adaptive: parked threads retire and are re-created on demand     1676 ms
+  ok    rapid workload changes: alternating bursts every 15 ms         1311 ms
+  ok    stealing: successful steals happen on an uneven workload        184 ms
+  ok    stealing: unsuccessful attempts are detected and counted       1017 ms
+  ok    stealing: overhead-aware policy rejects tiny tasks under a huge overhead       17 ms
+  ok    trace: events are consistent (start after submit, end after start, steals move pending tasks)       78 ms
+  ok    wsams: balanced, stable workload is detected and Fixed is chosen       15 ms
+  ok    wsams: fluctuating workload (sudden spike) is detected and Adaptive is chosen        3 ms
+  ok    wsams: uneven workload is detected (stealable imbalance) and Hybrid is chosen        1 ms
+  ok    wsams: imbalance from RUNNING tasks only is not treated as stealable        1 ms
+  ok    wsams: combined fluctuation + imbalance is evaluated together        2 ms
+  ok    wsams: empty workload - no NaN, zero-average imbalance is 0, idle → Adaptive       12 ms
+  ok    wsams: wrong execution-time predictions - measured costs still reveal variation        2 ms
+  ok    wsams: hysteresis - enter and exit thresholds differ              1 ms
+  ok    wsams: switching cooldown, residence and stability hold are enforced        2 ms
+  ok    wsams: cost-benefit check rejects a switch that does not pay off        1 ms
+  ok    wsams: oscillating workload cannot cause excessive switching       16 ms
+  FAIL  wsams: AUTO switches strategies during a real run; every task exactly once java.lang.AssertionError: expected run-time strategy switches, got 1.0
+java.lang.AssertionError: expected run-time strategy switches, got 1.0
+	at os.sched.TestMain.check(TestMain.java:34)
+	at os.sched.TestMain.lambda$register$47(TestMain.java:687)
+	at os.sched.TestMain.lambda$main$0(TestMain.java:44)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+  ok    wsams: forced strategy switches every 0.5 ms while tasks run - no loss, no duplicates, no deadlock      517 ms
+  ok    wsams: shutdown while switching with pending work never hangs       20 ms
+  ok    wsams: correctness under continuous incoming workloads (continuous + dynamic + spike)    10707 ms
+  ok    wsams: wrong calibration (5x off, no learning) still executes correctly      123 ms
+  ok    wsams: trace contains analyses, switches and explanations from real decisions     1139 ms
+  ok    benchmark: six modes + ablation variants run on identical workloads      928 ms
+
+43 passed, 1 failed (37.8 s, 9 logical cores)

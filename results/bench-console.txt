@@ -1,0 +1,76 @@
+benchmark: 8 scenario(s) × 6 mode(s) × 5 repeats on 10 logical cores
+
+== Light (1500 tasks, ≈334 ms of predicted work) — medians of 5 runs ==
+mode            wall ms   ±cv% speedup vsFixed  tasks/s    cpu% wrkUtl%  avgWait  maxResp  avgAct wrkrSec  steals decis.ms  trans    ok
+sequential        297.3    4.5    1.00    0.14     5045    14.5    99.9   145.11    296.8    1.00    0.30       0    0.00      0   yes
+fixed              42.2    8.5    7.05    1.00    35561    72.0    97.9    16.72     36.4   10.00    0.42       0    0.00      0   yes
+adaptive           41.7    7.3    7.14    1.01    36013    75.0    99.0    22.51     41.4    9.00    0.35       0    6.49      0   yes
+random-steal       38.5   62.4    7.72    1.10    38963    81.6    95.9    17.40     36.2   10.00    0.38     106    0.39      0   yes
+hybrid             42.6    4.4    6.97    0.99    35173    78.4    98.3    23.45     42.4    9.00    0.36     171   10.05      0   yes
+auto               40.9    3.7    7.26    1.03    36632    82.4    98.0    22.65     40.6    9.00    0.34     498    9.48      1   yes
+
+== Heavy (80 tasks, ≈974 ms of predicted work) — medians of 5 runs ==
+mode            wall ms   ±cv% speedup vsFixed  tasks/s    cpu% wrkUtl%  avgWait  maxResp  avgAct wrkrSec  steals decis.ms  trans    ok
+sequential        928.9    1.5    1.00    0.12       86    10.4   100.0   451.65    928.8    1.00    0.93       0    0.00      0   yes
+fixed             115.5    5.2    8.04    1.00      693    79.8    91.6    45.17    115.1   10.00    1.15       0    0.00      0   yes
+adaptive          116.6    7.4    7.96    0.99      686    78.1    91.8    46.51    116.5    9.18    1.10       0    1.35      0   yes
+random-steal      119.5    2.8    7.77    0.97      669    76.6    84.2    41.34    118.9   10.00    1.19      15    0.31      0   yes
+hybrid            115.6    3.3    8.03    1.00      692    78.1    90.8    51.23    115.5    9.10    1.08      14    2.54      0   yes
+auto              114.9   12.6    8.09    1.01      696    79.4    95.4    49.28    114.6    9.36    1.08      24    3.13      1   yes
+
+== Balanced (400 tasks, ≈781 ms of predicted work) — medians of 5 runs ==
+mode            wall ms   ±cv% speedup vsFixed  tasks/s    cpu% wrkUtl%  avgWait  maxResp  avgAct wrkrSec  steals decis.ms  trans    ok
+sequential        697.1    0.6    1.00    0.12      574    10.8   100.0   345.42    696.9    1.00    0.70       0    0.00      0   yes
+fixed              85.7    5.3    8.13    1.00     4666    82.8    95.7    40.97     85.3   10.00    0.85       0    0.00      0   yes
+adaptive           87.1    8.9    8.00    0.98     4591    81.1    96.6    43.15     87.0    9.29    0.81       0    3.07      0   yes
+random-steal       80.5    9.6    8.66    1.07     4971    87.1    96.6    37.13     79.7   10.00    0.80      46    0.15      0   yes
+hybrid             84.1    4.7    8.29    1.02     4756    83.4    97.3    43.01     84.0    9.38    0.78      52    2.54      0   yes
+auto               85.8    4.4    8.13    1.00     4663    80.3    98.3    43.93     85.6    9.38    0.79      84    3.09      1   yes
+
+== Highly uneven (500 tasks, ≈1155 ms of predicted work) — medians of 5 runs ==
+mode            wall ms   ±cv% speedup vsFixed  tasks/s    cpu% wrkUtl%  avgWait  maxResp  avgAct wrkrSec  steals decis.ms  trans    ok
+sequential       1061.3    0.8    1.00    0.16      471    10.3   100.0   551.17   1061.1    1.00    1.06       0    0.00      0   yes
+fixed             168.3    3.8    6.31    1.00     2972    68.7    75.4    49.65    167.9   10.00    1.68       0    0.00      0   yes
+adaptive          169.4   14.1    6.27    0.99     2952    65.1    79.4    50.76    169.3    8.73    1.55       0    2.39      0   yes
+random-steal      168.8    8.2    6.29    1.00     2962    64.5    68.9    48.11    168.3   10.00    1.69     137    0.36      0   yes
+hybrid            153.7    9.7    6.91    1.09     3253    74.0    83.1    38.58    153.6    9.00    1.44      60    3.25      0   yes
+auto              160.3    8.4    6.62    1.05     3119    73.2    83.9    39.27    160.2    8.85    1.49     149    5.26      1   yes
+
+== Sudden spikes (13878 tasks, ≈4734 ms of predicted work) — medians of 5 runs ==
+mode            wall ms   ±cv% speedup vsFixed  tasks/s    cpu% wrkUtl%  avgWait  maxResp  avgAct wrkrSec  steals decis.ms  trans    ok
+sequential       4265.9    1.0    1.00    0.35     3253    11.8   100.0  1492.56   2766.5    1.00    4.27       0    0.00      0   yes
+fixed            1499.8    0.0    2.84    1.00     9253    33.9    30.1     6.11    104.4   10.00   15.00       0    0.00      0   yes
+adaptive         1500.1    0.0    2.84    1.00     9252    33.7    69.5     6.36    108.0    4.14    6.37       0    3.69      0   yes
+random-steal     1499.8    0.0    2.84    1.00     9253    35.5    29.9     4.46    119.4   10.00   15.00    4375   50.47      0   yes
+hybrid           1499.9    0.0    2.84    1.00     9252    34.0    70.1     4.79    115.2    4.23    6.44    2536   13.89      0   yes
+auto             1500.0    0.0    2.84    1.00     9252    34.7    70.3     4.99    122.0    4.16    6.42    1092   11.77      6   yes
+
+== Gradually decreasing (7721 tasks, ≈8392 ms of predicted work) — medians of 5 runs ==
+mode            wall ms   ±cv% speedup vsFixed  tasks/s    cpu% wrkUtl%  avgWait  maxResp  avgAct wrkrSec  steals decis.ms  trans    ok
+sequential       7311.1    0.0    1.00    0.21     1056    10.4   100.0  3212.69   5813.1    1.00    7.31       0    0.00      0   yes
+fixed            1502.2    0.0    4.87    1.00     5140    51.0    51.8    22.68     60.3   10.00   15.02       0    0.00      0   yes
+adaptive         1502.2    0.0    4.87    1.00     5140    49.9    79.1    22.89     63.5    6.30    9.64       0    2.14      0   yes
+random-steal     1502.3    0.0    4.87    1.00     5139    50.6    50.9    19.82     86.0   10.00   15.02    1299   11.65      0   yes
+hybrid           1502.2    0.0    4.87    1.00     5140    51.0    80.6    23.75     92.0    6.24    9.54    1182    5.59      0   yes
+auto             1502.3    0.0    4.87    1.00     5140    50.0    80.4    22.88     91.7    6.16    9.36     956    6.26      8   yes
+
+== Continuous arrivals (7526 tasks, ≈10280 ms of predicted work) — medians of 5 runs ==
+mode            wall ms   ±cv% speedup vsFixed  tasks/s    cpu% wrkUtl%  avgWait  maxResp  avgAct wrkrSec  steals decis.ms  trans    ok
+sequential       9201.7    0.5    1.00    0.17      818    10.9   100.0  3844.43   7705.0    1.00    9.20       0    0.00      0   yes
+fixed            1521.0    0.1    6.05    1.00     4948    64.5    63.7     0.31     32.8   10.00   15.21       0    0.00      0   yes
+adaptive         1519.9    0.0    6.05    1.00     4952    64.7    68.3     0.46     33.0    9.19   14.23       0    3.55      0   yes
+random-steal     1520.3    0.0    6.05    1.00     4950    64.9    64.2     0.37     35.3   10.00   15.20    4389   11.50      0   yes
+hybrid           1520.4    0.1    6.05    1.00     4950    65.2    68.6     0.53     32.8    9.20   14.05    3523   16.91      0   yes
+auto             1520.2    0.0    6.05    1.00     4951    64.7    68.2     0.62     32.2    9.16   14.07    3306   18.24      9   yes
+
+== Dynamic mixed workload — automatic strategy switching (9845 tasks, ≈14976 ms of predicted work) — medians of 5 runs ==
+mode            wall ms   ±cv% speedup vsFixed  tasks/s    cpu% wrkUtl%  avgWait  maxResp  avgAct wrkrSec  steals decis.ms  trans    ok
+sequential      12575.1    0.5    1.00    0.24      783    10.4   100.0  4539.99   9575.6    1.00   12.58       0    0.00      0   yes
+fixed            3001.4    0.0    4.19    1.00     3280    45.1    44.1     0.08     19.4   10.00   30.01       0    0.00      0   yes
+adaptive         3001.4    0.0    4.19    1.00     3280    45.3    69.5     0.17     20.3    6.34   19.29       0    3.78      0   yes
+random-steal     3001.4    0.0    4.19    1.00     3280    45.7    44.0     0.09     19.4   10.00   30.01    3514   30.26      0   yes
+hybrid           3001.4    0.0    4.19    1.00     3280    45.6    69.2     0.18     18.7    6.33   19.11    3799   17.46      0   yes
+auto             3001.4    0.0    4.19    1.00     3280    45.8    68.3     0.37     26.2    6.39   19.24     787   11.79     11   yes
+
+results: results/bench.json
+csv:     results/bench.csv
