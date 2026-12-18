@@ -6,6 +6,10 @@
 
 Can a scheduler tell when moving work between threads will save more time than it costs? WSAMS tests this question with matrix multiplication, prime sieving, sorting and image processing. It runs real computations on Java worker threads. The host operating system decides which CPU cores run those threads.
 
+![The workload analysis engine selects Fixed, Adaptive or Hybrid scheduling and uses execution measurements to guide future decisions.](docs/figures/workload-aware-scheduling.webp)
+
+**Figure 1.** Workload-aware scheduling architecture illustrating runtime workload analysis, dynamic strategy selection and continuous performance feedback.
+
 ## What changed during a burst?
 
 In a five-repeat Mac benchmark, Fixed and AUTO both finished in about 1.5 seconds. The important difference was how many workers they kept active while waiting for new tasks.
