@@ -2,9 +2,26 @@
 
 **Operating Systems · Java 17+ · User-space scheduling**
 
-[System demonstration](#system-demonstration) · [Seven decisions explained](docs/CASE_STUDY.md) · [Experiment gallery](docs/screenshots/README.md) · [Technical report](TECHNICAL_REPORT.md) · [Architecture](docs/ARCHITECTURE.md) · [Demonstration](docs/DEMO.md) · [Benchmark data](results/bench.csv) · [Build guide](GUIDE.md)
+[STAR features](#core-innovations--star-features) · [System demonstration](#system-demonstration) · [Seven decisions explained](docs/CASE_STUDY.md) · [Experiment gallery](docs/screenshots/README.md) · [Technical report](TECHNICAL_REPORT.md) · [Architecture](docs/ARCHITECTURE.md) · [Demonstration](docs/DEMO.md) · [Benchmark data](results/bench.csv) · [Build guide](GUIDE.md)
 
 Can a scheduler tell when moving work between threads will save more time than it costs? WSAMS tests this question with matrix multiplication, prime sieving, sorting and image processing. It runs real computations on Java worker threads. The host operating system decides which CPU cores run those threads.
+
+## Core Innovations & STAR Features
+
+### Primary STAR Feature — Workload Analysis Engine
+
+The Workload Analysis Engine is the decision-making core of WSAMS. Approximately every 5 ms, it evaluates five runtime workload characteristics: **volume, complexity, imbalance, fluctuation and scheduling overhead**. These observations guide scheduling decisions without requiring advance knowledge of upcoming workload phases.
+
+### Supporting Innovations
+
+| Innovation | How WSAMS addresses the challenge |
+|---|---|
+| **Self-Adaptive Strategy Selection** | Automatically selects between Fixed, Adaptive and Hybrid scheduling policies based on observed computational demand and workload imbalance. |
+| **Predictive Intelligent Work Stealing** | Ranks potential victims by estimated remaining computational work, evaluates batch sizes and rejects ordinary steals when the predicted benefit is insufficient. Currently executing tasks are not transferred. |
+| **Adaptive Resource Management** | Dynamically activates, parks and reuses Java worker threads as demand changes, reducing unnecessary active worker time and repeated thread creation. |
+| **Overhead-Aware Scheduling and Switching** | Preserves existing worker threads and task queues when policies change. Hysteresis, cooldown, minimum residence time and stability confirmation help avoid unnecessary transitions. |
+
+**What distinguishes WSAMS:** These mechanisms operate together in a continuous feedback loop. Rather than committing to a single scheduling policy, WSAMS observes runtime conditions, evaluates trade-offs and changes its behaviour when justified. The project evaluates this integration experimentally; the best-performing policy still depends on the workload.
 
 ![The workload analysis engine selects Fixed, Adaptive or Hybrid scheduling and uses execution measurements to guide future decisions.](docs/figures/workload-aware-scheduling.webp)
 
