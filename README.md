@@ -10,6 +10,17 @@ Can a scheduler tell when moving work between threads will save more time than i
 
 **Figure 1.** Workload-aware scheduling architecture illustrating runtime workload analysis, dynamic strategy selection and continuous performance feedback.
 
+## Technical Skills Demonstrated
+
+| Skill | Application in WSAMS |
+|---|---|
+| **Operating Systems** | Multicore scheduling, worker lifecycle management, synchronization and dynamic resource allocation. |
+| **Concurrent Programming** | Java multithreading, thread-safe task queues, worker parking and reactivation. |
+| **Algorithm Engineering** | Predictive workload estimation, intelligent victim selection, adaptive batch stealing and cost-benefit optimization. |
+| **System Design** | Runtime workload analysis, feedback-driven strategy selection and safeguards against excessive switching. |
+| **Performance Engineering** | Comparative benchmarking, scheduling-overhead measurement and ablation studies across workloads. |
+| **Software Testing & Visualization** | Exactly-once task verification, regression testing, interactive scheduling visualization and recorded decision replay. |
+
 ## System Demonstration
 
 The first three figures follow individual scheduling decisions. The last two compare complete runs. Select any screenshot to enlarge it, or browse the [full ten-image gallery](docs/screenshots/README.md).
