@@ -2,7 +2,7 @@
 
 **Operating Systems · Java 17+ · User-space scheduling**
 
-[STAR features](#core-innovations--star-features) · [System demonstration](#system-demonstration) · [Seven decisions explained](docs/CASE_STUDY.md) · [Experiment gallery](docs/screenshots/README.md) · [Technical report](TECHNICAL_REPORT.md) · [Architecture](docs/ARCHITECTURE.md) · [Demonstration](docs/DEMO.md) · [Benchmark data](results/bench.csv) · [Build guide](GUIDE.md)
+**[▶ CSE323 project video · 4:54 (MP4)](https://github.com/zariHub-7/WSAMS/raw/refs/heads/main/docs/video/WSAMS_CSE323_PROJECT_DEMONSTRATION.mp4)** · [STAR features](#core-innovations--star-features) · [System demonstration](#system-demonstration) · [Seven decisions explained](docs/CASE_STUDY.md) · [Experiment gallery](docs/screenshots/README.md) · [Technical report](TECHNICAL_REPORT.md) · [Architecture](docs/ARCHITECTURE.md) · [Terminal guide](docs/DEMO.md) · [Benchmark data](results/bench.csv) · [Build guide](GUIDE.md)
 
 Can a scheduler tell when moving work between threads will save more time than it costs? WSAMS tests this question with matrix multiplication, prime sieving, sorting and image processing. It runs real computations on Java worker threads. The host operating system decides which CPU cores run those threads.
 
@@ -39,6 +39,8 @@ The Workload Analysis Engine is the decision-making core of WSAMS. Approximately
 | **Software Testing & Visualization** | Exactly-once task verification, regression testing, interactive scheduling visualization and recorded decision replay. |
 
 ## System Demonstration
+
+[Download the narrated walkthrough (MP4, 1080p)](https://github.com/zariHub-7/WSAMS/raw/refs/heads/main/docs/video/WSAMS_CSE323_PROJECT_DEMONSTRATION.mp4) to follow the Workload Analysis Engine, automatic strategy changes and work stealing. The video shows a separate MacBook run, so its measurements can differ from the results below.
 
 The first three figures follow individual scheduling decisions. The last two compare complete runs. Select any screenshot to enlarge it, or browse the [full ten-image gallery](docs/screenshots/README.md).
 
